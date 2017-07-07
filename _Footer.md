@@ -1,1 +1,1 @@
-转载自https://github.com/angular/angular.js/
+仅供收藏使用
