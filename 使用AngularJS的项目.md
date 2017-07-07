@@ -67,3 +67,5 @@ http://aisel.co
 * https://waitwhile.com - Waitlist app for businesses to manage guest queues, with customizable SMS alerts, wait time estimator and customer insights.
 * https://invoice-generator.com - One-click invoices with no sign up required
 * https://github.com/JohnnyTheTank/apiNG - enables you to receive, aggregate, limit, order and display data from one or more sources.
+
+转载自https://github.com/angular/angular.js/
